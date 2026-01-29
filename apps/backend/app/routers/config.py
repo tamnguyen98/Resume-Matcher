@@ -180,7 +180,7 @@ async def test_llm_connection(request: LLMConfigRequest | None = None) -> dict:
         ),
     )
 
-    test_prompt = "Hi"
+    test_prompt = "Respond with the word 'OK' and nothing else."
     return await check_llm_health(config, include_details=True, test_prompt=test_prompt)
 
 
